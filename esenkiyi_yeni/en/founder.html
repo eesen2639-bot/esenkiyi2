@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Founder | ESENKIYI Maritime</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;0&family=Literata:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../css/abstracts/variables.css"> 
+    <link rel="stylesheet" href="../css/base/reset.css">
+    <link rel="stylesheet" href="../css/base/base.css"> <link rel="stylesheet" href="../css/vendors/normalize.css">
+
+    <link rel="stylesheet" href="../css/layout/grid.css">
+    <link rel="stylesheet" href="../css/layout/header.css">
+    <link rel="stylesheet" href="../css/layout/footer.css">
+    <link rel="stylesheet" href="../css/layout/navigation.css">
+    
+    <link rel="stylesheet" href="../css/components/buttons.css">
+    <link rel="stylesheet" href="../css/components/cards.css">
+    <link rel="stylesheet" href="../css/components/forms.css">
+
+    <link rel="stylesheet" href="../css/pages/kurucumuz.css"> 
+    <link rel="icon" type="image/png" href="../images/favicon-32x32.png">
+    
+    <style>
+/* Vizyondaki resim ve sağ sütun hizalama: görseli büyüt, kenarları yumuşat, butonu resim altıyla hizala */
+.vizyon-section .row {
+    align-items: stretch; /* sütunları aynı yüksekliğe getirir */
+}
+
+/* Görsel sütunu: kapsayıcıyı esnet ve iç resmi hücreyi dolduracak şekilde ayarla */
+.vizyon-section .vizyon-foto {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    padding: 0; /* istenirse küçük iç boşluk ekleyin */
+}
+.vizyon-section .vizyon-foto img {
+    width: 100%;
+    height: 100%;
+    max-height: 620px;         /* masaüstünde görseli büyüt (istediğiniz değere ayarlayın) */
+    object-fit: cover;         /* kırparak kutuyu doldurur */
+    border-radius: 12px;       /* kenarları yumuşatır */
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    display: block;
+}
+
+/* Sağ sütun: içeriği dikeyde düzenle ve butonu alta ittirmek için flex kullan */
+.vizyon-section .vizyon-bilgi {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1rem;
+    padding-left: 2rem;
+    box-sizing: border-box;
+}
+/* Butonu her zaman sütunun altına yasla */
+.vizyon-section .vizyon-bilgi .btn {
+    margin-top: auto;
+    align-self: flex-start; /* butonu sola hizalamak isterseniz kullanın; ortalamak için center */
+    min-width: 260px;       /* buton genişliğini kontrol etmek isterseniz ayarlayın */
+}
+
+/* Küçük ekranlarda stacked davranışa geri dön ve görsel maksimum yüksekliği azalt */
+@media (max-width: 768px) {
+    .vizyon-section .row { align-items: stretch; }
+    .vizyon-section .vizyon-foto img { max-height: 320px; border-radius: 8px; }
+    .vizyon-section .vizyon-bilgi { padding-left: 0; }
+    .vizyon-section .vizyon-bilgi .btn { margin-top: 1rem; align-self: stretch; }
+}
+</style>
+</head>
+<body>
+<header class="main-header">
+        <div class="container">
+            <nav class="main-nav">
+                <a href="index.html" class="logo"> 
+                    <img src="../images/logo.png" alt="Esenkıyı Company Logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="company-profile.html">Company Profile</a></li>
+                            <li><a href="founder.html">Founder</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Our Services</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="towage-services.html">Towage</a></li>
+                            <li><a href="ship-salvage.html">Ship Salvage</a></li>
+                            <li><a href="ship-agency.html">Ship Agency</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="lang-switch-wrapper">
+                    <a href="../kurucumuz.html" class="lang-btn ">TR</a>
+    
+                    <a href="en/founder.html" class="lang-btn active">EN</a>
+                </div>
+                <button class="menu-toggle" aria-label="Open/Close Menu">
+                    <span class="hamburger"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <main><div id="top"></div>
+        <section class="hero-section about-hero bg-primary-dark bg-section">
+          <div class="image-background-container hero-image-bg-layer" style="background-image: url('../images/kaptan.jpg');">
+            <!-- alternatif: <img> istemiyorsanız bu yapıyı kullanın; şu an background-image inline olarak ayarlandı -->
+          </div>
+
+          <div class="hero-overlay-dark image-overlay"></div>
+
+          <div class="container hero-content-wrapper text-left">
+            <div class="hero-text-block">
+              <h1 class="hero-overline-title">OUR FOUNDER</h1>
+
+              <P class="hero-main-heading">Captain Ahmet Yılmaz: A Lifetime in Maritime</P>
+
+              <p class="lead-text-light">On the path he set out on with a passion for maritime, he founded Esenkıyı Maritime with his vast experience and leadership qualities, becoming a symbol of trust and innovation in the sector.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="gallery-section">
+    <div class="gallery-container">
+        
+        <div class="gallery-item">
+            <img src="../images/kurucu1.jpg" alt="Illustrative Image 1">
+            <div class="overlay">
+                <h3 class="overlay-title">VISIONARY LEADERSHIP</h3>
+                <p class="overlay-text">The architect of our company's inspiring journey from its foundation to the present day. Shaping the future with decisions that guide the industry.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="../images/kurucu2.jpg" alt="Illustrative Image 2">
+            <div class="overlay">
+                <h3 class="overlay-title">OPERATIONAL EXCELLENCE</h3>
+                <p class="overlay-text">The key figure ensuring the flawless execution of project management and operational processes. Efficiency and quality are his core principles.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="../images/kurucu3.jpg" alt="Illustrative Image 3">
+            <div class="overlay">
+                <h3 class="overlay-title">FINANCIAL STRATEGIST</h3>
+                <p class="overlay-text">The experienced name behind our strong financial structure and sustainable growth. An expert in risk management and investment strategies.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="../images/kurucu4.jpg" alt="Illustrative Image 4">
+            <div class="overlay">
+                <h3 class="overlay-title">TECHNOLOGY AND INNOVATION</h3>
+                <p class="overlay-text">The founder who manages our company's digital transformation and pioneers technological innovations. He brings a modern perspective to our solutions.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="../images/kurucu5.jpg" alt="Illustrative Image 5">
+            <div class="overlay">
+                <h3 class="overlay-title">CORPORATE RELATIONS EXPERT</h3>
+                <p class="overlay-text">The person who manages our global partnerships and strong customer relationships. He is the public face of our company and the guarantor of its reliability.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+        
+
+        <section class="vizyon-section bg-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-2 vizyon-foto">
+                        <img src="../images/kurucumuzliderlik.jpg" alt="Esenkıyı Maritime Future Vision">
+                    </div>
+                    <div class="col-2 vizyon-bilgi">
+                        <h2>Leadership Philosophy and Future Vision</h2>
+                        <p>Captain Ahmet Yılmaz's leadership approach is built on **honesty, transparency**, and a strong team spirit. He encourages the continuous development of employees and believes that every individual adds value to the company.</p>
+                        <p>With the principles of innovation and sustainability that form the foundation of the company, he aims to lead the sector. As Esenkıyı Maritime, our vision is to be a pioneer in the digitalizing maritime world with environmentally friendly and technological solutions.</p>
+                        <a href="#" class="btn btn-secondary">Discover Our Vision »</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section>
+    <footer>
+    <div class="container">
+        <div>
+            <div class="footer-brand">ESENKIYI</div> 
+            <div class="footer-slogan">We stand by you with trust, quality, and experience in maritime services.</div>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </div>
+    <div class="container copyright">
+        © 2024 ESENKIYI. All rights reserved.
+    </div>
+</footer>
+</section>
+   
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="../js/global.js"></script>
+    <script src="../js/kurucumuz-animasyon.js"></script>
+     <script src="../js/ok.js"></script>
+     <script src="../js/kaydirma.js"></script>
+     <script src="../js/main.js"></script>
+    <a href="#top" id="scroll-to-top" class="scroll-to-top-btn" title="Back to Top">
+    <i class="fas fa-arrow-up"></i> 
+</a>
+</body>
+</html>

@@ -1,0 +1,88 @@
+/* css/components/_cards.css - GÜNCELLENMİŞ RENK KONTÜR TASARIMI */
+
+/* Yeni Renk Tanımları */
+:root {
+    --card-fill-color: #ecedf2; /* Krem/Açık Gri İç Dolgu */
+    --card-border-color: #3c467b; /* Kurumsal Mavi Kontür/Çizgi */
+    /* Diğer global değişkenlerinizin var olduğunu varsayıyoruz */
+}
+
+.card {
+    /* İÇ DOLGU RENGİ: Yeni krem rengi */
+    background-color: var(--card-fill-color); 
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    
+    /* İNCE KONTÜR ÇİZGİSİ (box-shadow ile birleştirildi) */
+    /* Çizgiyi ve hafif gölgeyi birleştiriyoruz */
+    box-shadow: 0 0 0 1px var(--card-border-color), /* İnce dış kontür */
+                0 4px 15px rgba(0, 0, 0, 0.08);    /* Hafif alt gölge */
+    
+    height: 100%; 
+    transition: transform 0.3s, box-shadow 0.3s;
+    
+    /* ÜST VURGU ÇİZGİSİ: İnce ve kurumsal mavi */
+    border-top: 5px solid var(--card-border-color); 
+}
+
+.card:hover {
+    transform: translateY(+7px); /* Hafif yukarı kayma */
+    
+    /* Hover'da gölgeyi artır, kontürü koru */
+    box-shadow: 0 0 0 1px var(--card-border-color),
+                0 10px 25px rgba(0, 0, 0, 0.30);
+    
+    border-top-color: var(--primary-color); /* Hover'da vurgu rengi (turuncu/sarı) */
+}
+
+.card h3 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    color: var(--primary-color); /* Başlık rengi ana kurumsal renkten gelsin */
+}
+
+.card p {
+    font-size: 1rem;
+    color: var(--dark-color);
+}
+
+.card .card-icon {
+    color: #3c467b;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* ========================================================================= */
+/* Rakam Kartları için Özel Stil (.stats-card) */
+/* ========================================================================= */
+
+.stats-card {
+    text-align: center;
+    /* İÇ DOLGU RENGİ: Ana renk (primary-color) teması korundu */
+    background-color: var(--primary-color, #003366); 
+    color: var(--white-color);
+    
+    /* KONTÜR VE ÇİZGİ AYARI */
+    border-top-color: var(--accent-color); /* Vurgu rengi kalır */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Kontür bu kartta çıkarıldı, çünkü arka plan koyu */
+}
+
+.stats-card:hover {
+    /* İstatistik kartının hover efekti için biraz daha koyu primary renk kullanabiliriz */
+    background-color: color-mix(in srgb, var(--accent-color), black 10%);
+}
+
+.stats-card span {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: var(--light-color); /* Rakam rengi */
+    line-height: 1;
+}
+
+.stats-card p {
+    color: var(--secondary-color);
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}

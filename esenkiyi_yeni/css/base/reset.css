@@ -1,0 +1,21 @@
+/* css/base/_reset.css */
+*, *::before, *::after {
+    box-sizing: border-box; /* Responsive tasarımın temeli */
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none; /* Bağlantı alt çizgilerini kaldır */
+    color: inherit; /* Varsayılan olarak metin rengini devral */
+}
+
+ul, ol {
+    list-style: none; /* Listelerin işaretlerini kaldır */
+}
+
+img {
+    display: block;
+    max-width: 100%; /* Resimlerin kapsayıcıdan taşmasını engeller */
+    height: auto;
+}

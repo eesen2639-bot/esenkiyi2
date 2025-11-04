@@ -1,0 +1,59 @@
+/* css/layout/_footer.css (GÜNCEL VERSİYON) */
+
+footer {
+    /* ARKA PLAN RENGİ DÜZELTİLDİ: Koyu Mavi veya Çok Koyu Renk */
+    background-color: var(--primary-color); 
+    /* VEYA: background-color: var(--dark-color); Eğer dark-color'ı güncellediyseniz */
+    /* VEYA: background-color: #1a2233; (Ekstra koyu, lacivert tonu) */
+    
+    color: var(--white-color);
+    padding: 1.5rem 0;
+}
+
+footer > div:first-child.container {
+    /* Ana footer içeriği için ortalama yapısı */
+    display: flex;
+    flex-direction: column; /* Dikey sıralama */
+    align-items: center; /* Merkeze hizalama */
+    text-align: center;
+    
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--white-color); /* Ayrım çizgisini daha açık yapalım */
+}
+
+/* Footer Metinleri */
+.footer-brand {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: var(--light-color);
+}
+
+.footer-slogan {
+    margin-bottom: 1.5rem;
+    color: var(--white-color);
+    max-width: 600px; /* Sloganın çok yayılmasını engeller */
+}
+
+/* Sosyal Medya Linkleri */
+.social-links {
+    margin-bottom: 1rem; /* Telif hakkı kısmından ayırır */
+}
+
+footer a {
+    color: var(--secondary-color);
+    margin: 0 0.75rem; /* Linkler arası boşluk */
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: var(--accent-color);
+}
+
+/* Telif Hakkı (Copyright) Bölümü */
+footer > div.copyright {
+    text-align: center;
+    padding-top: 1.5rem;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
+}

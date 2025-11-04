@@ -1,0 +1,12 @@
+:root {
+    --primary-color: #3c467b;      /* Koyu Mavi */
+    --secondary-color: #cbdceb;    /* Daha Açık Mavi */
+    --accent-color: #bf092f;       /* Kırmızımsı Turuncu (Sarı/Altın Sarısı demiştiniz, ancak verilen kod bu: #ed3f19. Bunu kullanıyorum.) */
+    --light-color: #6ba5c4;
+    --dark-color: #1a2233;
+    --white-color:#ecedf2;
+
+
+    --font-heading: 'DM Serif Text', serif;
+    --font-body: 'Literata', serif;
+}

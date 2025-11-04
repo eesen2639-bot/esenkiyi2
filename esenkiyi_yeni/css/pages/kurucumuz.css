@@ -1,0 +1,463 @@
+/* css/pages/_kurucumuz.css */
+
+/* =========================================== */
+/* 1. KURUCU HERO BÖLÜMÜ */
+/* =========================================== */
+.hero-section {
+  color: var(--white-color, #ffffff);
+  min-height: 100vh;
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Arka plan katmanı (background-image ile kullanılıyor) */
+.hero-image-bg-layer,
+.image-background-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Eğer img ile kullanmak isterseniz (alternatif) */
+.image-background-container img.hero-full-bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+/* Overlay (koyu ton) */
+.hero-overlay-dark,
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  z-index: -1;
+}
+
+/* İçerik kapsayıcısı */
+.hero-content-wrapper {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 1200px;
+  padding: 2rem;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* Metin bloğu (okunurluk için genişlik sınırı) */
+.hero-text-block {
+  max-width: 800px;
+}
+
+/* Overline başlık */
+.hero-overline-title {
+  font-size: 3rem;
+  line-height: 1.08;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+/* Ana başlık */
+.hero-main-heading {
+  font-size: 3.5rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+/* Açıklama metni */
+.lead-text-light {
+  font-size: 1.2rem;
+  max-width: 90%;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .hero-section {
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-main-heading {
+    font-size: 2.8rem;
+  }
+  .hero-overline-title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-content-wrapper {
+    padding: 1.25rem;
+    text-align: center;
+  }
+  .hero-text-block {
+    max-width: 100%;
+  }
+  .hero-overline-title {
+    font-size: 1.5rem;
+  }
+  .hero-main-heading {
+    font-size: 2rem;
+  }
+  .lead-text-light {
+    font-size: 1rem;
+  }
+}
+/* Make hero text follow company-profile layout: constrained left-aligned block, h1 normal, paragraph italic */
+.hero-section .hero-content-wrapper {
+    /* match company-profile sizing and left alignment */
+    position: relative;
+    z-index: 10;
+    max-width: 1200px;      /* aynı genişlik kısıtlaması */
+    padding: 2rem;          /* içerik etrafı nefes alanı */
+    box-sizing: border-box;
+    text-align: left;       /* solda hizala (şirket profili gibi) */
+    align-self: flex-start; /* hero içinde yukarı/sola doğru konumlandır */
+    margin-left: 0;         /* container içinde sol hizalama */
+    color: var(--white-color, #fff);
+}
+
+/* iç bloğun maksimum okunabilir genişliği (şirket profili ile aynı) */
+.hero-section .hero-text-block {
+    max-width: 800px; /* okunurluk için sınır */
+}
+
+/* Başlık düz (normal), italik kaldırıldı */
+.hero-section .hero-content-wrapper h1,
+.hero-section h1 {
+    font-style: normal !important; /* düz yazı */
+    font-weight: 700;               /* daha belirgin başlık */
+    color: var(--light-color);      /* mevcut renk korunur */
+    margin-top: 0;                  /* gerektiğinde üst boşluğu azalt */
+}
+
+/* Hero içindeki açıklama/paragraf italic yap */
+.hero-section .hero-content-wrapper p,
+.hero-section p {
+   
+    color: var(--white-color);
+    margin-bottom: 1.25rem;
+}
+
+/* Override hero text colors with direct HEX (replace the HEX values as needed) */
+.hero-section .hero-overline-title {
+	/* ESENKIYI yazısı rengi - burayı istediğiniz HEX ile değiştirin */
+	color: #cbdceb !important; /* <- change this HEX for ESENKIYI */
+}
+
+.hero-section .hero-main-heading {
+	/* Başlık: "Denizcilikte Güvenin ve Tecrübenin Mimarisi" - burayı istediğiniz HEX ile değiştirin */
+	color: #f2ece4 !important; /* <- change this HEX for the main heading */
+    
+}
+
+.hero-section .lead-text-light {
+	/* Açıklama/paragraf: italik metin rengi - burayı istediğiniz HEX ile değiştirin */
+	color: #f2ece4 !important; /* <- change this HEX for the paragraph */
+}
+
+/* Mobilde tekrar ortala (daha iyi görünürlük için) */
+@media (max-width: 768px) {
+    .hero-section .hero-content-wrapper {
+        text-align: center;
+        padding: 1.25rem;
+        align-self: center;
+    }
+    .hero-section .hero-text-block { max-width: 100%; }
+    .hero-section .hero-content-wrapper h1 { font-size: 2.2rem; }
+}
+
+/* Make index hero (the ESENKIYI one) position like the "BİZ KİMİZ?" company-profile hero */
+.hero-section.about-hero .hero-content-wrapper {
+    /* align like company-profile: left-aligned block, pushed down from top */
+    text-align: left !important;
+    align-self: flex-start !important;
+    max-width: 1200px;
+    padding: 2rem;
+    box-sizing: border-box;
+
+    /* Dikey ofset: blok daha aşağı/üst taşınsın istiyorsanız buradaki değeri değiştirin.
+       Öneri: doğrudan margin değeri yerine --hero-top-offset değişkenini kullanın. */
+    margin: 180px auto 0 auto; /* <- burayı değiştirmek yazıyı aşağı/üst taşır */
+    /* Alternatif olarak doğrudan: margin: 140px auto 0 auto; şeklinde değiştirin */
+
+    /* Yatay içerik içi kaydırma: metni iç konteyner içinde sola/sağa taşımak için değiştirin */
+    padding-left: 1.8rem; /* <- burayı artır/s azaltarak sola/haydaze hareket ettirebilirsiniz */
+}
+
+/* iç metin bloğunun şirket profili ile aynı şekilde dar tutulmasını sağla */
+.hero-section.about-hero .hero-text-block {
+    max-width: 800px;
+}
+
+/* başlık ve diğer metinlerin z-index ve konum ayarları */
+.hero-section.about-hero .hero-overline-title,
+.hero-section.about-hero .hero-main-heading,
+.hero-section.about-hero .lead-text-light {
+    position: relative;
+    z-index: 12;
+}
+
+/* Mobil: küçük ekranlarda ortala ve üst boşluğu azalt */
+@media (max-width: 768px) {
+    .hero-section.about-hero .hero-content-wrapper {
+        text-align: center !important;
+        margin: 6vh auto 0 auto; /* mobilde daha küçük üst boşluk */
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+    .hero-section.about-hero .hero-text-block { max-width: 100%; }
+}
+
+/* EŞİT BAŞLIK BOYUTU VE BOŞLUKLARI */
+/* "ESENKIYI" ve "Denizcilikte Güvenin ve Tecrübenin Mimarisi" başlıklarını eşit boyutta göster */
+.hero-section .hero-overline-title {
+    font-size: 3rem;      /* Başlık boyutu (her iki başlık için aynı yapıldı) */
+    line-height: 1.08;
+    font-weight: 700;
+    margin-bottom: 0.6rem; /* alt boşluk */
+    text-transform: uppercase;
+}
+
+/* Ana başlık aynı boyutta, fakat italic korunur */
+.hero-section .hero-main-heading {
+    font-size: 3rem;      /* Aynı boyut */
+    line-height: 1.08;
+    font-weight: 700;
+    margin-bottom: 0.9rem; /* küçük farkla okunurluğu koru */
+    font-style: italic !important; /* italik kalması istendiği için zorla uygula */
+}
+
+/* Mobilde oranları küçült */
+@media (max-width: 768px) {
+    .hero-section .hero-overline-title,
+    .hero-section .hero-main-heading {
+        font-size: 1.8rem; /* mobil uyum */
+        line-height: 1.05;
+    }
+}
+
+
+:root {
+    --site-header-height: 70px;
+    --gallery-overlay-color: 0,0,0;
+    --gallery-overlay-opacity: 0.18;
+    --gallery-overlay-opacity-hover: 0.75; /* Hover'da daha koyu kararma */
+    --gallery-text-color: #ffffff;
+    --gallery-transition: 400ms; /* Animasyon süresi biraz artırıldı */
+    --gallery-hover-height: 25vh; /* Hover'da item'ın alacağı yükseklik */
+    --gallery-initial-height: 20vh; /* Başlangıç yüksekliği (100vh / 5 = 20vh) */
+    --gallery-initial-scale: 1.03; /* başlangıçta hafif büyüt: hover sırasında alt arka plan görünmez */
+    --gallery-hover-scale: 1.18;   /* hover'da uygulanacak hedef ölçek */
+}
+
+/* Galeri Bölümünün Tam Ekran Ayarları */
+.gallery-section {
+    width: 100%;
+    overflow: hidden; 
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    padding-top: calc(var(--site-header-height));
+    position: relative;
+    z-index: 1;
+}
+
+.gallery-section::before {
+    content: "";
+    display: block;
+    height: var(--site-header-height);
+    width: 100%;
+    background: #ffffff;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+.gallery-section .gallery-container {
+    position: relative;
+    z-index: 1;
+    padding-top: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    /* Eğer 5 item varsa ve hover'da genişleme istiyorsanız: */
+    min-height: calc(100vh - var(--site-header-height));
+    background-color: #000; /* seamleri gizlemek için koyu arka plan */
+}
+
+/* Her Bir Galeri Öğesi Ayarları */
+.gallery-item {
+    position: relative;
+    width: 100%;
+    /* Başlangıçta eşit dağılım, tüm öğelerin yüksekliği esnek olsun */
+    flex: 1 1 0; 
+    overflow: hidden;
+    display: block;
+    background: none;
+    transition: flex-grow var(--gallery-transition) ease, z-index 0s, margin var(--gallery-transition) ease;
+    background-color: #000; /* hover sırasında alt katman beyaz görünmesin */
+    line-height: 0; /* ensure no subpixel gap by avoiding fractional line height */
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    /* Transform ile büyüme, filter ile kararma efekti için */
+    transform: scale(var(--gallery-initial-scale)); /* küçük ön-ölçek */
+    transition: transform var(--gallery-transition) ease, filter var(--gallery-transition) ease;
+    will-change: transform;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    display: block;                 /* inline-gap engelleme */
+}
+
+/* 🎯 HOVER GENİŞLEME EFEKTİ 🎯 */
+.gallery-item:hover {
+    /* Hover'da esnekliği artırarak dikeyde genişlemesini sağla */
+    flex-grow: 1.5; /* Bu değer ne kadar büyük olursa o kadar genişler */
+    z-index: 10; /* Üstteki ve alttaki öğelerin üstüne çıkmasını sağla */
+}
+
+/* Hover Efektleri: Görsel Büyüme ve Kararma */
+.gallery-item:hover img,
+.gallery-item:focus-within img,
+.gallery-item:focus img {
+    transform: scale(var(--gallery-hover-scale)); /* hover hedef ölçek */
+    filter: brightness(0.6);
+}
+
+/* Overlay (Üzerine gelindiğinde çıkan katman) */
+.gallery-item .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(var(--gallery-overlay-color), var(--gallery-overlay-opacity));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--gallery-text-color);
+    text-align: center;
+    padding: 1rem;
+    /* Başlangıçta tam şeffaf ve hafif yukarıda */
+    opacity: 0; 
+    transform: translateY(10px);
+    transition: background var(--gallery-transition) ease, 
+                opacity var(--gallery-transition) ease, 
+                transform var(--gallery-transition) ease;
+}
+
+/* Hover'da Overlay'in Belirmesi */
+.gallery-item:hover .overlay {
+    opacity: 1;
+    transform: translateY(0);
+    background: rgba(var(--gallery-overlay-color), var(--gallery-overlay-opacity-hover));
+}
+
+/* Overlay İçeriği Stilleri */
+.overlay-title { margin: 0 0 0.35rem 0; font-size: clamp(1.4rem, 2.5vw, 2.2rem); font-weight:700; }
+.overlay-text { margin: 0 0 0.6rem 0; font-size: clamp(1rem, 1.8vw, 1.2rem); }
+
+/* Link Butonu */
+.overlay-link {
+    display: inline-block;
+    padding: .5rem 1rem;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.12);
+    color: var(--gallery-text-color);
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.18);
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+.overlay-link:hover {
+    background: rgba(255,255,255,0.25);
+    transform: scale(1.05);
+}
+
+/* Mobil Uyum (768px altı) */
+@media (max-width: 768px) {
+    :root { --site-header-height: 60px; }
+    .gallery-section { padding-top: calc(var(--site-header-height)); }
+    .gallery-section::before { height: var(--site-header-height); }
+    
+    /* Mobil'de genişleme efektini devre dışı bırakıp sabit yükseklik verilebilir
+       Aksi takdirde, küçük ekranda çok büyük bir alanı kaplayabilir. */
+    .gallery-item {
+        flex: 0 0 20vh; /* Mobil'de her zaman 20vh (veya isteğinize göre 30vh) kalsın */
+    }
+    
+    .gallery-item:hover {
+        flex-grow: 0; /* Hover genişlemesini kapat */
+        z-index: 1; /* Z-index yükseltmeyi kapat */
+    }
+    
+    .gallery-item:hover img {
+        transform: scale(1.05); /* Sadece hafif büyüme kalsın */
+    }
+    
+    .overlay-title { font-size: 1.2rem; }
+    .overlay-text { font-size: 0.95rem; }
+}
+
+/* Galeri overlay başlığı hover/focus durumunda istenen renk olsun */
+.gallery-item:hover .overlay-title,
+.gallery-item:focus-within .overlay-title,
+.gallery-item:focus .overlay-title {
+    color: #ecedf2; /* hover'da başlık rengi */
+}
+
+/* Ensure overlay titles keep the intended color and transition smoothly (prevents brief blue flash) */
+.gallery-item .overlay .overlay-title {
+    color: var(--gallery-text-color) !important; /* explicit base color to avoid inheritance flashes */
+    transition: color var(--gallery-transition) ease, opacity var(--gallery-transition) ease, transform var(--gallery-transition) ease;
+}
+
+/* Also ensure overlay text inherits the same stable color */
+.gallery-item .overlay .overlay-text {
+    color: var(--gallery-text-color) !important;
+    transition: color var(--gallery-transition) ease, opacity var(--gallery-transition) ease;
+}
+
+/* Hover / Focus: set desired hover color with high specificity and !important */
+.gallery-item:hover .overlay .overlay-title,
+.gallery-item:focus-within .overlay .overlay-title,
+.gallery-item:focus .overlay .overlay-title {
+    color: #ecedf2 !important; /* hover başlık rengi */
+}
+/* =========================================== */
+/* VİZYON BÖLÜMÜ */
+/* =========================================== */
+.vizyon-bilgi .btn {
+    margin-top: 2rem; /* Buton ile üstündeki paragraf arasına boşluk ekler */
+}

@@ -1,0 +1,238 @@
+/* css/layout/_navigation.css (Son Hal: Sabit Hamburger ve Hizalama) */
+
+/* ------------------------------------------- */
+/* GENEL VE MASAÜSTÜ STİLLERİ */
+/* ------------------------------------------- */
+
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    padding: 0 1rem;    /* give horizontal breathing room instead of huge left padding */
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* Logo: use normal flow (no absolute positioning) so menu aligns correctly across pages */
+.logo {
+    z-index: 1001;
+    display: flex;
+    align-items: center;
+    height: 70px;
+    margin: 0;
+    position: relative; /* was absolute - now in normal flow */
+    left: auto;
+    top: auto;
+}
+
+/* Logo image size tuned to header height */
+.logo img {
+    height: 56px; /* adjust to fit nicely inside 70px header */
+    width: auto;
+    display: block;
+}
+
+/* Nav links: allow them to push to the right of the logo */
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    margin-left: auto; /* key: push links to the right of the logo */
+}
+
+.nav-links > li {
+    position: relative;
+    margin: 0 0.25rem;
+}
+
+.nav-links a {
+    color: var(--white-color);
+    display: block;
+    padding: 0 1rem;
+    line-height: 70px;
+    font-weight: 300;
+    text-transform: uppercase;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--white-color);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* DROPDOWN MENÜ STİLİ */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 10;
+    min-width: 200px;
+    
+    padding: 0;
+    z-index: 10;
+    background-color: var(--primary-color);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    border-top: 3px solid #bf092f;
+    border-radius: 0 0 10px 10px;
+    overflow: hidden;
+}
+
+/* OVERRIDE: dropdown kutusu rengi ve link renkleri (kolayca düzenleyin) */
+.dropdown-menu {
+    /* dropdown kutu rengi (changeable): */
+    background-color: var(--primary-color); /* dropdown box color — değiştir: e.g. #123456 veya var(--your-color) */
+    /* ...other existing rules (box-shadow, border, vb.) are preserved above... */
+}
+
+/* Reduce dropdown box height and make it scrollable if content exceeds limit.
+   Adjust --dropdown-max-height to tune the maximum visible height. */
+:root {
+	--dropdown-max-height: 400px; /* düşürmek/artsın diye burayı değiştirin */
+}
+
+.dropdown-menu {
+	/* limit the visible height and allow internal scrolling */
+	max-height: var(--dropdown-max-height);
+	overflow-y: auto;
+	padding: 0.25rem 0; /* hafif üst/alt boşluk: önceki 0 idi */
+}
+
+/* Make dropdown links more compact to reduce overall box height */
+.dropdown-menu li a {
+	padding: 0.45rem 1rem;   /* önceki 0.75rem -> daha sıkışık görünüm */
+	line-height: 1.2;       /* daha sıkı satır yüksekliği */
+	font-size: 0.95rem;     /* istenirse biraz küçült */
+}
+
+/* Linklerin rengi beyaz olsun ve hoverda değişmesin */
+.dropdown-menu li a {
+    color: var(--white-color); /* dropdown yazı rengi: beyaz olarak sabitlenir */
+    /* padding ve line-height'ı burada tekrarlamak istemezseniz mevcut kural korunur */
+}
+
+.dropdown-menu li a:hover {
+    background-color:rgb(242, 236, 228,0.2 ); /* hover arka plan: değiştirilebilir (örn: rgba(...) ) */
+    color:var(--white-color) ; /* hoverda da yazı beyaz kalsın */
+    /* comment: eğer hover arka planı istemiyorsanız bu satırı kaldırın veya transparent yapın */
+}
+
+.dropdown:hover > .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li {
+    border-bottom: 1px solid var(--secondary-color);
+}
+
+.dropdown-menu li:last-child {
+    border-bottom: none;
+}
+
+/* 1. Üç Çizgi (Hamburger) */
+.hamburger {
+    /* display: block olmalı, burada 'display: none !important' olmamalıdır! */
+    display: block; /* VEYA BU KURALI BURADAN KALDIRIN */
+    
+    width: 25px;
+    height: 3px;
+    background-color: var(--white-color);
+    position: relative;
+    border-radius: 1px;
+    transition: background-color 0.3s;
+}
+/* 2. Üst ve Alt Çizgiler */
+.hamburger::before,
+.hamburger::after {
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 3px;
+    background-color: var(--white-color);
+    border-radius: 1px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+/* Üst ve Alt Çizgiyi Hizala (Kapalı Durumda) */
+.hamburger::before {
+    transform: translateY(-8px);
+}
+
+.hamburger::after {
+    transform: translateY(8px);
+}
+
+
+.menu-toggle {
+    display: none; /* Masaüstünde GİZLİ OLMALI */
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    z-index: 1005;
+    position: relative; 
+}
+/* ------------------------------------------- */
+/* AÇIK DURUM (Sadece Görünüm/Renk Değişimi) */
+/* ------------------------------------------- */
+
+/* Menü açıkken simgenin rengini ayarlayabiliriz (isteğe bağlı) */
+.menu-toggle.is-active .hamburger {
+    background: var(--white-color);
+}
+
+.menu-toggle.is-active .hamburger::before,
+.menu-toggle.is-active .hamburger::after {
+    background: var(--white-color);
+}
+
+/* ------------------------------------------- */
+/* RESPONSIVE AYARLARI (MOBİL ÇEKMECE GÖRÜNÜMÜ) */
+/* ------------------------------------------- */
+
+/* css/layout/_navigation.css içindeki @media (max-width: 1024px) */
+@media (max-width: 1024px) {
+    /* Hide desktop nav and show mobile toggle */
+    .nav-links {
+        display: none !important;
+    }
+
+    .menu-toggle {
+        display: block !important;
+        margin-left: auto;
+        z-index: 10010 !important;
+    }
+
+    .nav-links.is-open {
+        display: flex !important;
+        flex-direction: column;
+        position: fixed;
+        top: 70px;
+        right: 0;
+        width: 220px;
+        min-height: calc(100vh - 70px);
+        z-index: 10005;
+        background-color: var(--primary-color) !important;
+        box-shadow: -8px 0 24px rgba(0,0,0,0.45) !important;
+        -webkit-backdrop-filter: none !important;
+        backdrop-filter: none !important;
+    }
+
+    /* Keep logo reasonable on small screens */
+    .logo {
+        display: flex;
+        align-items: center;
+        height: 70px;
+    }
+    .logo img {
+        height: 40px; /* slightly smaller on mobile */
+    }
+
+    /* When menu open, body is locked by JS class; keep CSS support */
+    .menu-open-body {
+        overflow: hidden;
+        position: fixed;
+        width: 100%;
+    }
+}

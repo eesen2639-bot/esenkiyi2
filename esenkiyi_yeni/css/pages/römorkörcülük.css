@@ -1,0 +1,650 @@
+/* css/pages/_romorkorculuk.css */
+
+/* ========================================================================= */
+/* HERO BÖLÜMÜ (ANASAYFA İLE AYNI) */
+/* ========================================================================= */
+
+/* Temel container */
+.hero-section {
+  color: var(--white-color, #ffffff);
+  min-height: 100vh;
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Arka plan katmanı (background-image ile kullanılıyor) */
+.hero-image-bg-layer,
+.image-background-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Eğer img ile kullanmak isterseniz (alternatif) */
+.image-background-container img.hero-full-bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+/* Overlay (koyu ton) */
+.hero-overlay-dark,
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  z-index: -1;
+}
+
+/* İçerik kapsayıcısı */
+.hero-content-wrapper {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 1200px;
+  padding: 2rem;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* Metin bloğu (okunurluk için genişlik sınırı) */
+.hero-text-block {
+  max-width: 800px;
+}
+
+/* Overline başlık */
+.hero-overline-title {
+  font-size: 3rem;
+line-height: 1.08;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+/* Ana başlık */
+.hero-main-heading {
+  font-size: 3.5rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+/* Açıklama metni */
+.lead-text-light {
+  font-size: 1.2rem;
+  max-width: 90%;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .hero-section {
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-main-heading {
+    font-size: 2.8rem;
+  }
+  .hero-overline-title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-content-wrapper {
+    padding: 1.25rem;
+    text-align: center;
+  }
+  .hero-text-block {
+    max-width: 100%;
+  }
+  .hero-overline-title {
+    font-size: 1.5rem;
+  }
+  .hero-main-heading {
+    font-size: 2rem;
+  }
+  .lead-text-light {
+    font-size: 1rem;
+  }
+}
+/* Make hero text follow company-profile layout: constrained left-aligned block, h1 normal, paragraph italic */
+.hero-section .hero-content-wrapper {
+    /* match company-profile sizing and left alignment */
+    position: relative;
+    z-index: 10;
+    max-width: 1200px;      /* aynı genişlik kısıtlaması */
+    padding: 2rem;          /* içerik etrafı nefes alanı */
+    box-sizing: border-box;
+    text-align: left;       /* solda hizala (şirket profili gibi) */
+    align-self: flex-start; /* hero içinde yukarı/sola doğru konumlandır */
+    margin-left: 0;         /* container içinde sol hizalama */
+    color: var(--white-color, #fff);
+}
+
+/* iç bloğun maksimum okunabilir genişliği (şirket profili ile aynı) */
+.hero-section .hero-text-block {
+    max-width: 800px; /* okunurluk için sınır */
+}
+
+/* Başlık düz (normal), italik kaldırıldı */
+.hero-section .hero-content-wrapper h1,
+.hero-section h1 {
+    font-style: normal !important; /* düz yazı */
+    font-weight: 700;               /* daha belirgin başlık */
+    color: var(--light-color);      /* mevcut renk korunur */
+    margin-top: 0;                  /* gerektiğinde üst boşluğu azalt */
+}
+
+/* Hero içindeki açıklama/paragraf italic yap */
+.hero-section .hero-content-wrapper p,
+.hero-section p {
+   
+    color: var(--white-color);
+    margin-bottom: 1.25rem;
+}
+
+/* Override hero text colors with direct HEX (replace the HEX values as needed) */
+.hero-section .hero-overline-title {
+	/* ESENKIYI yazısı rengi - burayı istediğiniz HEX ile değiştirin */
+	color: #cbdceb !important; /* <- change this HEX for ESENKIYI */
+}
+
+.hero-section .hero-main-heading {
+	/* Başlık: "Denizcilikte Güvenin ve Tecrübenin Mimarisi" - burayı istediğiniz HEX ile değiştirin */
+	color: #f2ece4 !important; /* <- change this HEX for the main heading */
+    
+}
+
+.hero-section .lead-text-light {
+	/* Açıklama/paragraf: italik metin rengi - burayı istediğiniz HEX ile değiştirin */
+	color: #f2ece4 !important; /* <- change this HEX for the paragraph */
+}
+
+/* Mobilde tekrar ortala (daha iyi görünürlük için) */
+@media (max-width: 768px) {
+    .hero-section .hero-content-wrapper {
+        text-align: center;
+        padding: 1.25rem;
+        align-self: center;
+    }
+    .hero-section .hero-text-block { max-width: 100%; }
+    .hero-section .hero-content-wrapper h1 { font-size: 2.2rem; }
+}
+
+/* Make index hero (the ESENKIYI one) position like the "BİZ KİMİZ?" company-profile hero */
+.hero-section.about-hero .hero-content-wrapper {
+    /* align like company-profile: left-aligned block, pushed down from top */
+    text-align: left !important;
+    align-self: flex-start !important;
+    max-width: 1200px;
+    padding: 2rem;
+    box-sizing: border-box;
+
+    /* Dikey ofset: blok daha aşağı/üst taşınsın istiyorsanız buradaki değeri değiştirin.
+       Öneri: doğrudan margin değeri yerine --hero-top-offset değişkenini kullanın. */
+    margin: 180px auto 0 auto; /* <- burayı değiştirmek yazıyı aşağı/üst taşır */
+    /* Alternatif olarak doğrudan: margin: 140px auto 0 auto; şeklinde değiştirin */
+
+    /* Yatay içerik içi kaydırma: metni iç konteyner içinde sola/sağa taşımak için değiştirin */
+    padding-left: 1.8rem; /* <- burayı artır/s azaltarak sola/haydaze hareket ettirebilirsiniz */
+}
+
+/* iç metin bloğunun şirket profili ile aynı şekilde dar tutulmasını sağla */
+.hero-section.about-hero .hero-text-block {
+    max-width: 800px;
+}
+
+/* başlık ve diğer metinlerin z-index ve konum ayarları */
+.hero-section.about-hero .hero-overline-title,
+.hero-section.about-hero .hero-main-heading,
+.hero-section.about-hero .lead-text-light {
+    position: relative;
+    z-index: 12;
+}
+
+/* Mobil: küçük ekranlarda ortala ve üst boşluğu azalt */
+@media (max-width: 768px) {
+    .hero-section.about-hero .hero-content-wrapper {
+        text-align: center !important;
+        margin: 6vh auto 0 auto; /* mobilde daha küçük üst boşluk */
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+    .hero-section.about-hero .hero-text-block { max-width: 100%; }
+}
+
+/* EŞİT BAŞLIK BOYUTU VE BOŞLUKLARI */
+/* "ESENKIYI" ve "Denizcilikte Güvenin ve Tecrübenin Mimarisi" başlıklarını eşit boyutta göster */
+.hero-section .hero-overline-title {
+    font-size: 3rem;      /* Başlık boyutu (her iki başlık için aynı yapıldı) */
+    line-height: 1.08;
+    font-weight: 700;
+    margin-bottom: 0.6rem; /* alt boşluk */
+    text-transform: uppercase;
+}
+
+/* Ana başlık aynı boyutta, fakat italic korunur */
+.hero-section .hero-main-heading {
+    font-size: 3rem;      /* Aynı boyut */
+    line-height: 1.08;
+    font-weight: 700;
+    margin-bottom: 0.9rem; /* küçük farkla okunurluğu koru */
+    font-style: italic !important; /* italik kalması istendiği için zorla uygula */
+}
+
+/* Mobilde oranları küçült */
+@media (max-width: 768px) {
+    .hero-section .hero-overline-title,
+    .hero-section .hero-main-heading {
+        font-size: 1.8rem; /* mobil uyum */
+        line-height: 1.05;
+    }
+}
+
+/* =========================================== */
+/* İKİ SECTION ARASINDA KESİNTİSİZ ARKAPLAN */
+/* =========================================== */
+
+.full-bg-wrapper {
+    position: relative; /* İçindeki elemanlar için konumlandırma bağlamı oluştur */
+    overflow: hidden; /* Dışarı taşan kısmı gizle */
+    z-index: 1; /* Diğer elemanların üzerinde olmasını garantile */
+}
+
+.full-bg-wrapper::before {
+    content: "";
+    position: absolute;   /* was fixed -> now absolute so it scrolls with the wrapper */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;         /* fills the wrapper's height; when wrapper scrolls out, image goes away */
+
+    background-image: url('../../images/cizgi.jpg'); /* existing image path (adjust if needed) */
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* remove background-attachment: fixed; so image scrolls with content */
+    background-position: center center;
+
+    z-index: -1; /* sit behind wrapper content but above page background */
+    pointer-events: none; /* ensure it doesn't block interactions */
+}
+
+/* Önemli Not: Arka planı sabitlerken, içeriklerin (özellikle ilk section'daki) görünürlüğünü sağlamalıyız. */
+/* Eğer ilk section'daki karartma katmanınız varsa (hero-overlay), bu zaten işinizi görecektir. */
+/* Eğer karartma katmanı yoksa, içeriklerin arka planı şeffaf olmalıdır. */
+
+
+/* Ek ayar: İçeriklerin arka planının şeffaf olduğundan emin olun. */
+.content-background-wrapper .bg-section {
+    background-color: transparent !important;
+    /* Bu, sarmalayıcı içindeki tüm bölümlerin arka planını şeffaf yapar. */
+}
+/* =========================================== */
+/* 2. OPERASYONEL MÜKEMMELLİK (Resim/Metin) */
+/* =========================================== */
+.excellence-section .row {
+    align-items: center;
+}
+
+.excellence-img-col {
+    position: relative;
+    padding: 2rem;
+}
+
+.excellence-img-col img {
+    width: 85%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Tecrübe Rozeti */
+.experience-badge {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    padding: 1rem 1.5rem;
+    border-radius:20px;
+    color: var(--primary-color);
+    text-align: center;
+    line-height: 1.2;
+    z-index: 10;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.experience-badge strong {
+    font-size: 1.8rem;
+    display: block;
+}
+.excellence-text-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.75rem; /* başlık, paragraflar ve buton arasındaki artırılmış eşit boşluk */
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+/* Butonu daha aşağıya it: ekstra üst boşluk ver */
+.excellence-text-col .btn {
+    margin-top: 1.25rem; /* buton daha aşağıda görünsün */
+    align-self: flex-start;
+}
+
+.excellence-text-col {
+    padding-left: 3rem;
+    padding-top: 5rem;
+}
+
+/* Küçük ekranlarda metin akışını bozmayacak şekilde ayar */
+@media (max-width: 768px) {
+	.excellence-text-col {
+		padding-left: 0;
+		align-items: stretch;
+		justify-content: flex-start; /* mobilde üstten akış korunsun */
+	}
+}
+
+/* =========================================== */
+/* 3. HİZMET KARTLARI (4'lü Grid) */
+/* =========================================== */
+.services-section h2 {
+    margin-bottom: 3rem;
+}
+
+/* English page title position fix */
+:lang(en) .services-section {
+    padding-top: 8rem;
+}
+
+.services-grid {
+    gap: 2rem;
+}
+
+:root {
+	--card-fill-color: #ecedf2;    /* Krem/Açık Gri İç Dolgu */
+	--card-border-color: #3c467b;  /* Kurumsal Mavi Kontür/Çizgi */
+}
+
+.services-grid .service-card {
+    /* iç dolgu ve genel kutu */
+    background-color: var(--card-fill-color);
+    padding: 2rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    
+    /* ince kontür + hafif gölge (kontürü box-shadow ile garanti ediyoruz) */
+    box-shadow:
+        0 0 0 1px var(--card-border-color),
+        0 4px 15px rgba(0, 0, 0, 0.08);
+    height: 100%;
+    transition: transform 280ms cubic-bezier(.2,.9,.2,1), box-shadow 280ms ease;
+    will-change: transform;
+    
+    /* üst vurgu şeridi (kalıcı) */
+    border-top: 5px solid var(--card-border-color);
+    /* kenar çizgisi görünürlüğü için opsiyonel outline: */
+    outline: 0;
+}
+
+/* Hover: yukarı hareket etsin (mevcut gölge korunur/çoğaltılır) */
+.services-grid .service-card:hover {
+	transform: translateY(-20px); /* yukarı taşı */
+	box-shadow:
+		0 0 0 1px var(--card-border-color),
+		0 14px 30px rgba(0, 0, 0, 0.32);
+}
+
+/* Mobilde daha az hareket: performans ve görünürlük için azalt */
+@media (max-width: 768px) {
+	.services-grid .service-card:hover {
+		transform: translateY(-4px);
+	}
+}
+
+/* Kart içindeki başlık ve paragraf stilleri */
+.services-grid .service-card h3 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    color: #3c467b; /* card heading color explicit as requested */
+}
+
+.services-grid .service-card p {
+    font-size: 1rem;
+    color: var(--dark-color);
+    flex-grow: 1;
+}
+
+/* Card icon color: set to brand dark blue (#3c467b) */
+.services-grid .service-card .icon,
+.services-grid .service-card .card-icon {
+    color: #3c467b; /* explicit hex as requested */
+}
+
+/* =========================================== */
+/* 4. FİLO GÜCÜ BÖLÜMÜ (Ters Çevrilmiş Metin/Resim) */
+/* =========================================== */
+.fleet-strength-section {
+    padding: 5rem 0;
+}
+.fleet-img img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.fleet-stats {
+    padding-right: 3rem;
+}
+
+.fleet-stats h2 {
+    color: #3c467b !important;
+}
+
+.stats-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+.stat-item {
+    background-color: var(--white-color);
+    padding: 1rem;
+    border-radius: 6px;
+    border-left: 4px solid var(--primary-color);
+}
+.stat-item strong {
+    font-size: 1.5rem;
+    display: block;
+    color: var(--primary-color);
+}
+.highlight-text {
+    font-weight: 700;
+}
+
+/* =========================================== */
+/* 5. GÜVENLİK VE SERTİFİKALAR BÖLÜMÜ */
+/* =========================================== */
+.security-section h2 {
+    margin-bottom: 1.5rem;
+}
+
+.certificate-grid {
+    /* display: flex ve justify-content: center KALDIRILDI. 
+       HTML'deki .row ve .col-3 zaten grid sistemi kullanıyor olmalı. */
+    gap: 3rem;
+    margin-top: 3rem;
+    
+    /* Grid sisteminizde .row sınıfı bulunuyorsa, bu kısım gereklidir: */
+    display: flex;
+    justify-content: center;
+    
+    /* Mobil düzende alt alta düşmesi için sarmalamayı açıyoruz */
+    flex-wrap: wrap; 
+}
+
+/* Mobildeki .col-3 elemanlarını ortalamak için CSS */
+.certificate-grid .col-3 {
+    /* Sertifika resmini ve yazısını ortala */
+    text-align: center; 
+    
+    /* DİKKAT: .col-3 yapınızın, mobilde genişliği %100 yapacak bir media query'si olmalıdır.
+       Eğer grid sisteminizde bu yoksa, burada manuel olarak ekliyoruz: */
+    width: 30%; /* PC'de yan yana durması için */
+    min-width: 150px; /* Sıkışmayı önler */
+}
+
+
+/* --- MOBİL CİHAZLAR İÇİN DÜZELTME (Örn: 768px altı) --- */
+@media (max-width: 768px) {
+    .certificate-grid {
+        gap: 2rem;
+    }
+    
+    .certificate-grid .col-3 {
+        /* 768px altında ikişerli dizilmeyi zorla */
+        width: 45%; 
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .certificate-grid {
+        /* Çok küçük ekranlarda alt alta düşmelerini garantile */
+        flex-direction: column;
+        align-items: center;
+    }
+    .certificate-grid .col-3 {
+        width: 80%; /* Daha dar bir genişlik */
+    }
+}
+
+.certificate-grid img {
+    opacity: 0.9;
+    transition: opacity 0.3s;
+}
+
+.certificate-grid img:hover {
+    opacity: 1;
+}
+.certificate-grid p {
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    color: var(--dark-color);
+}
+
+/* =========================================== */
+/* 6. HAREKETE GEÇİRME (CTA) BÖLÜMÜ */
+/* =========================================== */
+.cta-section {
+    color: var(--white-color);
+    padding: 4rem 0;
+}
+
+.cta-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.btn-large {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    margin-top: 1.5rem;
+}
+
+
+/* =========================================== */
+/* RESPONSIVE AYARLAR (MOBİL) */
+/* =========================================== */
+@media (max-width: 992px) {
+    .excellence-text-col {
+        padding-left: 0;
+        margin-top: 2rem;
+    }
+    .fleet-stats {
+        padding-right: 0;
+        margin-bottom: 2rem;
+    }
+    .stats-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Genel mobil düzen */
+    .excellence-section .row,
+    .fleet-strength-section .row {
+        flex-direction: column;
+    }
+    .certificate-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+    .service-card {
+        margin-bottom: 1.5rem;
+    }
+}
+/* =========================================== */
+/* HERO SONRASI İÇERİK ARKA PLANI */
+/* =========================================== */
+
+.content-background-wrapper {
+    position: relative;
+    z-index: 1;
+    background-color: #ecedf2; /* Yedek arka plan rengi */
+}
+
+.content-background-wrapper::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* start: set a CSS variable you can change to move the image down (use px, %, vh, etc.) */
+    --content-bg-offset: 0px; /* default: no offset — change this to e.g. 200px */
+    background-image: url('../../images/römorkörcülük.png');
+    background-size: cover;
+    /* vertical position uses the variable so you can nudge the image down:
+       - set --content-bg-offset to "200px" to move image 200px lower from the top
+       - you can also use percentages like "10%" or viewport units "10vh" */
+    background-position: top center; /* section başından başlasın */
+    background-repeat: no-repeat;
+    background-blend-mode: normal;   /* herhangi bir blend'i iptal et */
+    z-index: -1;
+    pointer-events: none;
+    opacity: 1;                       /* tam orijinal renkler */
+}
+
+/* Example: override for mobile if you want a different offset there */
+@media (max-width: 768px) {
+    .content-background-wrapper::before {
+        --content-bg-offset: 80px; /* try smaller offset on mobile */
+        background-position: center var(--content-bg-offset);
+        opacity: 0.14;
+    }
+}

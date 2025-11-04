@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | ESENKIYI Denizcilik</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;0&family=Literata:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome: ikonların görünmesi için -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/abstracts/variables.css"> 
+    <link rel="stylesheet" href="css/base/reset.css">
+    <link rel="stylesheet" href="css/base/base.css"> 
+    <link rel="stylesheet" href="css/vendors/normalize.css">
+
+    <link rel="stylesheet" href="css/layout/grid.css">
+    <link rel="stylesheet" href="css/layout/header.css">
+    <link rel="stylesheet" href="css/layout/footer.css">
+    <link rel="stylesheet" href="css/layout/navigation.css">
+    
+    <link rel="stylesheet" href="css/components/buttons.css">
+    <link rel="stylesheet" href="css/components/cards.css">
+    <link rel="stylesheet" href="css/components/forms.css">
+    
+    <link rel="stylesheet" href="css/pages/iletisim.css"> 
+    <link rel="icon" type="image/png" href="images/favicon-32x32.png">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <nav class="main-nav">
+                 <a href="index.html" class="logo"> 
+                    <img src="images/logo.png" alt="Esenkıyı Şirket Logosu">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li class="dropdown">
+                        <a href="#">Hakkımızda</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="sirket-profili.html">Şirket Profili</a></li>
+                            <li><a href="kurucumuz.html">Kurucumuz</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Hizmetlerimiz</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="romorkorculuk.html">Römorkörcülük</a></li>
+                            <li><a href="gemi-kurtarma.html">Gemi Kurtarma</a></li>
+                            <li><a href="gemi-acenteligi.html">Gemi Acenteliği</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+                <div class="lang-switch-wrapper">
+                    <a href="iletisim.html" class="lang-btn active">TR</a>
+    
+                    <a href="en/contact.html" class="lang-btn">EN</a>
+                </div>
+                <button class="menu-toggle" aria-label="Menü Aç/Kapat">
+                    <span class="hamburger"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <div id="top"></div>
+   <section>
+    <main class="contact-page-main" style="background-image: url('images/iletisim.jpg');">
+        <div class="contact-overlay"></div>
+        <div class="contact-content">
+            <form id="contactForm" class="contact-form-minimal" action="send_email.php" method="POST" data-url="send_email.php">
+                <div class="form-columns">
+                    <!-- Sol Sütun -->
+                    <div class="form-column-left">
+                        <div class="form-group-minimal">
+                            <label for="name">Adınız Soyadınız</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group-minimal">
+                            <label for="email">E-posta Adresiniz</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group-minimal">
+                            <label for="subject">Konu</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                    </div>
+                    <!-- Sağ Sütun -->
+                    <div class="form-column-right">
+                        <div class="form-group-minimal">
+                            <label for="message">Mesajınız</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-row-submit">
+                    <button type="submit" class="btn btn-primary hero-btn gonder-btn-minimal"> GÖNDERİN</button>
+                </div>
+                 <div id="form-message" class="form-status-message"></div>
+            </form>
+        </div>
+
+        <div class="contact-info-icons">
+            <div class="info-icon-item">
+                <div class="icon-circle">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="icon-text-box">
+                    <span>İzmir Aliağa Atatürk mahallesi <br>102 evler 415. Sokak no7</span>
+                </div>
+            </div>
+            <div class="info-icon-item">
+                <div class="icon-circle">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="icon-text-box">
+                    <span>info@esenkiyi.com.tr</span>
+                </div>
+            </div>
+            <div class="info-icon-item">
+                <div class="icon-circle">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <div class="icon-text-box">
+                    <span>+90 540 029 04 29</span>
+                </div>
+            </div>
+        </div>
+    </main>
+    </section>
+     <section>
+    <footer>
+        <div class="container">
+            <div>
+                <div class="footer-brand">ESENKIYI</div> 
+                <div class="footer-slogan">Denizcilikte güven, kalite ve tecrübe ile yanınızdayız.</div>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        <div class="container copyright">
+            © 2024 ESENKIYI. Tüm hakları saklıdır.
+        </div>
+    </footer>
+</section>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const form = document.getElementById('contactForm');
+        if (form) {
+            const submitButton = form.querySelector('.gonder-btn-minimal');
+            const messageDiv = document.getElementById('form-message');
+            const apiUrl = form.getAttribute('data-url');
+
+            form.addEventListener('submit', async function(e) {
+                e.preventDefault();
+
+                submitButton.disabled = true;
+                submitButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> GÖNDERİLİYOR...';
+                messageDiv.innerHTML = '';
+                messageDiv.className = 'form-status-message'; // Reset classes
+
+                try {
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        body: new FormData(form)
+                    });
+
+                    const result = await response.json();
+
+                    if (result.success) {
+                        messageDiv.innerHTML = `<p>${result.message}</p>`;
+                        messageDiv.classList.add('success');
+                        form.reset();
+                    } else {
+                        messageDiv.innerHTML = `<p>${result.message}</p>`;
+                        messageDiv.classList.add('error');
+                    }
+
+                } catch (error) {
+                    console.error('Gönderim hatası:', error);
+                    messageDiv.innerHTML = '<p>Sunucuya bağlanılamadı. Lütfen internet bağlantınızı kontrol edin.</p>';
+                    messageDiv.classList.add('error');
+                } finally {
+                    submitButton.disabled = false;
+                    submitButton.innerHTML = '<i class="fas fa-paper-plane"></i> GÖNDERİN';
+                }
+            });
+        }
+    });
+    </script>
+    <script src="js/global.js"></script>
+    <script src="js/ok.js"></script>
+    <script src="js/kaydirma.js"></script>
+    <script src="js/main.js"></script>
+    <a href="#top" id="scroll-to-top" class="scroll-to-top-btn" title="Başa Dön">
+        <i class="fas fa-arrow-up"></i> 
+    </a>
+</body>
+</html>

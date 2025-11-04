@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | ESENKIYI Maritime</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;0&family=Literata:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome: ikonların görünmesi için -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="../css/abstracts/variables.css"> 
+    <link rel="stylesheet" href="../css/base/reset.css">
+    <link rel="stylesheet" href="../css/base/base.css"> 
+    <link rel="stylesheet" href="../css/vendors/normalize.css">
+
+    <link rel="stylesheet" href="../css/layout/grid.css">
+    <link rel="stylesheet" href="../css/layout/header.css">
+    <link rel="stylesheet" href="../css/layout/footer.css">
+    <link rel="stylesheet" href="../css/layout/navigation.css">
+    
+    <link rel="stylesheet" href="../css/components/buttons.css">
+    <link rel="stylesheet" href="../css/components/cards.css">
+    <link rel="stylesheet" href="../css/components/forms.css">
+    
+    <link rel="stylesheet" href="../css/pages/iletisim.css"> 
+    <link rel="icon" type="image/png" href="../images/favicon-32x32.png">
+</head>
+<body>
+   <header class="main-header">
+        <div class="container">
+            <nav class="main-nav">
+                <a href="index.html" class="logo"> 
+                    <img src="../images/logo.png" alt="Esenkıyı Company Logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="company-profile.html">Company Profile</a></li>
+                            <li><a href="founder.html">Founder</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Our Services</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="towage-services.html">Towage</a></li>
+                            <li><a href="ship-salvage.html">Ship Salvage</a></li>
+                            <li><a href="ship-agency.html">Ship Agency</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="lang-switch-wrapper">
+                    <a href="../iletisim.html" class="lang-btn ">TR</a>
+    
+                    <a href="en/contact.html" class="lang-btn active">EN</a>
+                </div>
+                <button class="menu-toggle" aria-label="Open/Close Menu">
+                    <span class="hamburger"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <div id="top"></div>
+   <section>
+    <main class="contact-page-main" style="background-image: url('../images/iletisim.jpg');">
+        <div class="contact-overlay"></div>
+        <div class="contact-content">
+            <form id="contactForm" class="contact-form-minimal" action="send_email.php" method="POST" data-url="send_email.php">
+                <div class="form-columns">
+                    <!-- Sol Sütun -->
+                    <div class="form-column-left">
+                        <div class="form-group-minimal">
+                            <label for="name">Your Name and Surname</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group-minimal">
+                            <label for="email">Your E-mail Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group-minimal">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                    </div>
+                    <!-- Sağ Sütun -->
+                    <div class="form-column-right">
+                        <div class="form-group-minimal">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-row-submit">
+                    <button type="submit" class="btn btn-primary hero-btn gonder-btn-minimal"> SEND</button>
+                </div>
+                 <div id="form-message" class="form-status-message"></div>
+            </form>
+        </div>
+
+        <div class="contact-info-icons">
+            <div class="info-icon-item">
+                <div class="icon-circle">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="icon-text-box">
+                    <span>İzmir Aliağa Atatürk neighborhood <br>102 evler 415. Street no7</span>
+                </div>
+            </div>
+            <div class="info-icon-item">
+                <div class="icon-circle">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="icon-text-box">
+                    <span>info@esenkiyi.com.tr</span>
+                </div>
+            </div>
+            <div class="info-icon-item">
+                <div class="icon-circle">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <div class="icon-text-box">
+                    <span>+90 540 029 04 29</span>
+                </div>
+            </div>
+        </div>
+    </main>
+    </section>
+     <section>
+    <footer>
+    <div class="container">
+        <div>
+            <div class="footer-brand">ESENKIYI</div> 
+            <div class="footer-slogan">We stand by you with trust, quality, and experience in maritime services.</div>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </div>
+    <div class="container copyright">
+        © 2024 ESENKIYI. All rights reserved.
+    </div>
+</footer>
+</section>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const form = document.getElementById('contactForm');
+        if (form) {
+            const submitButton = form.querySelector('.gonder-btn-minimal');
+            const messageDiv = document.getElementById('form-message');
+            const apiUrl = form.getAttribute('data-url');
+
+            form.addEventListener('submit', async function(e) {
+                e.preventDefault();
+
+                submitButton.disabled = true;
+                submitButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> SENDING...';
+                messageDiv.innerHTML = '';
+                messageDiv.className = 'form-status-message'; // Reset classes
+
+                try {
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        body: new FormData(form)
+                    });
+
+                    const result = await response.json();
+
+                    if (result.success) {
+                        messageDiv.innerHTML = `<p>${result.message}</p>`;
+                        messageDiv.classList.add('success');
+                        form.reset();
+                    } else {
+                        messageDiv.innerHTML = `<p>${result.message}</p>`;
+                        messageDiv.classList.add('error');
+                    }
+
+                } catch (error) {
+                    console.error('Submission error:', error);
+                    messageDiv.innerHTML = '<p>Could not connect to the server. Please check your internet connection.</p>';
+                    messageDiv.classList.add('error');
+                } finally {
+                    submitButton.disabled = false;
+                    submitButton.innerHTML = '<i class="fas fa-paper-plane"></i> SEND';
+                }
+            });
+        }
+    });
+    </script>
+    <script src="../js/global.js"></script>
+    <script src="../js/ok.js"></script>
+    <script src="../js/kaydirma.js"></script>
+    <script src="../js/main.js"></script>
+    <a href="#top" id="scroll-to-top" class="scroll-to-top-btn" title="Back to Top">
+        <i class="fas fa-arrow-up"></i> 
+    </a>
+</body>
+</html>

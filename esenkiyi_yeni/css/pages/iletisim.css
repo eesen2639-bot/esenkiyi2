@@ -1,0 +1,265 @@
+/* =========================================== */
+/* İLETİŞİM SAYFASI GENEL STİLLERİ */
+/* =========================================== */
+
+
+
+.contact-page-main {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    box-sizing: border-box;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.contact-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent; /* Karartma kaldırıldı */
+    z-index: 1;
+}
+
+.contact-content {
+    position: absolute;
+    top: 15vh; /* Yukarıdan boşluk */
+    right: 5vw; /* Sağdan boşluk */
+    z-index: 2;
+    width: 100%;
+    max-width: 600px; /* Formun maksimum genişliği */
+}
+
+/* =========================================== */
+/* FORM STİLLERİ */
+/* =========================================== */
+
+
+.contact-form-minimal {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-columns {
+    display: flex;
+    gap: 3rem; /* Sütunlar arası boşluk */
+}
+
+.form-column-left,
+.form-column-right {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem; /* Alanlar arası dikey boşluk */
+    flex: 1;
+}
+
+.form-column-right textarea {
+    height: 100%; /* Mesaj kutusunun tüm sütunu kaplaması */
+}
+
+.form-group-minimal {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group-minimal label {
+    color: #3c467b; /* Mavi renk */
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.form-group-minimal input[type="text"],
+.form-group-minimal input[type="email"],
+.form-group-minimal textarea {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #3c467b; /* Mavi renk */
+    color: #333; /* Yazı rengi */
+    padding: 0.5rem 0;
+    font-size: 1.1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group-minimal input[type="text"]::placeholder,
+.form-group-minimal input[type="email"]::placeholder,
+.form-group-minimal textarea::placeholder {
+    color: #ffffffb3;
+}
+
+.form-group-minimal input[type="text"]:focus,
+.form-group-minimal input[type="email"]:focus,
+.form-group-minimal textarea:focus {
+    background-color: transparent !important; /* !! Eklenmeli !! */
+    border-bottom-color: #3c8dbc;
+}
+
+/* Otomatik Doldurma Arka Planını Kaldırma ve Metin Rengini Koruma */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus {
+     -webkit-box-shadow: 0 0 0px 1000px transparent inset !important; /* Arka planı tamamen saydam yap */
+    -webkit-text-fill-color: #333 !important; /* Yazı rengi normal kalsın */
+    background-color: transparent !important;
+    transition: background-color 9999s ease-in-out 0s !important; /* Chrome'un sarı rengini bastırır */
+}
+
+.form-group-minimal textarea {
+    min-height: 40px; /* Textarea'nın başlangıç yüksekliği */
+    resize: none;
+}
+
+.form-row-submit {
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+
+
+.form-status-message {
+    text-align: center;
+    margin-top: 1rem;
+    padding: 0.8rem;
+    border-radius: 5px;
+    font-weight: bold;
+    display: none; /* Başlangıçta gizli */
+}
+
+.form-status-message.success {
+    background-color: rgba(40, 167, 69, 0.9);
+    color: #fff;
+    display: block;
+}
+
+.form-status-message.error {
+    background-color: rgba(220, 53, 69, 0.9);
+    color: #fff;
+    display: block;
+}
+input, textarea {
+    background-color: transparent !important;
+    color: #333 !important;
+}
+
+
+/* =========================================== */
+/* ALT İKON BÖLÜMÜ STİLLERİ */
+/* =========================================== */
+
+.contact-info-icons {
+    position: absolute;
+    bottom: 5vh;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between; /* İkonları hizala */
+    z-index: 2;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.info-icon-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+    z-index: 2;
+}
+
+.icon-circle i {
+    font-size: 1.5rem;
+    color: #3c467b;
+    transition: opacity 0.3s ease;
+}
+
+.icon-text-box {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #FFFFFF;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease-in-out;
+    z-index: 1;
+    min-width: 60px; /* Başlangıç genişliği */
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.icon-text-box span {
+    color: #3c467b;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.3s ease 0.1s;
+}
+
+.info-icon-item:hover .icon-circle {
+    opacity: 0;
+    transform: scale(0.5);
+}
+
+.info-icon-item:hover .icon-text-box {
+    opacity: 1;
+    visibility: visible;
+    min-width: 250px; /* Genişlemiş hali */
+}
+
+.info-icon-item:hover .icon-text-box span {
+    opacity: 1;
+}
+
+/* =========================================== */
+/* RESPONSIVE AYARLAR */
+/* =========================================== */
+
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .contact-info-icons {
+        flex-direction: column;
+        gap: 1rem;
+        position: relative;
+        transform: none;
+        left: auto;
+        bottom: auto;
+        margin-top: 3rem;
+        margin-bottom: 2rem;
+    }
+
+    .info-icon-item:hover .icon-text-box {
+        min-width: 220px;
+    }
+}

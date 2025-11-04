@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurucumuz | ESENKIYI Denizcilik</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;0&family=Literata:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/abstracts/variables.css"> 
+    <link rel="stylesheet" href="css/base/reset.css">
+    <link rel="stylesheet" href="css/base/base.css"> <link rel="stylesheet" href="css/vendors/normalize.css">
+
+    <link rel="stylesheet" href="css/layout/grid.css">
+    <link rel="stylesheet" href="css/layout/header.css">
+    <link rel="stylesheet" href="css/layout/footer.css">
+    <link rel="stylesheet" href="css/layout/navigation.css">
+    
+    <link rel="stylesheet" href="css/components/buttons.css">
+    <link rel="stylesheet" href="css/components/cards.css">
+    <link rel="stylesheet" href="css/components/forms.css">
+
+    <link rel="stylesheet" href="css/pages/kurucumuz.css"> 
+    <link rel="icon" type="image/png" href="images/favicon-32x32.png">
+    
+    <style>
+/* Vizyondaki resim ve sağ sütun hizalama: görseli büyüt, kenarları yumuşat, butonu resim altıyla hizala */
+.vizyon-section .row {
+    align-items: stretch; /* sütunları aynı yüksekliğe getirir */
+}
+
+/* Görsel sütunu: kapsayıcıyı esnet ve iç resmi hücreyi dolduracak şekilde ayarla */
+.vizyon-section .vizyon-foto {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    padding: 0; /* istenirse küçük iç boşluk ekleyin */
+}
+.vizyon-section .vizyon-foto img {
+    width: 100%;
+    height: 100%;
+    max-height: 620px;         /* masaüstünde görseli büyüt (istediğiniz değere ayarlayın) */
+    object-fit: cover;         /* kırparak kutuyu doldurur */
+    border-radius: 12px;       /* kenarları yumuşatır */
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    display: block;
+}
+
+/* Sağ sütun: içeriği dikeyde düzenle ve butonu alta ittirmek için flex kullan */
+.vizyon-section .vizyon-bilgi {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1rem;
+    padding-left: 2rem;
+    box-sizing: border-box;
+}
+/* Butonu her zaman sütunun altına yasla */
+.vizyon-section .vizyon-bilgi .btn {
+    margin-top: auto;
+    align-self: flex-start; /* butonu sola hizalamak isterseniz kullanın; ortalamak için center */
+    min-width: 260px;       /* buton genişliğini kontrol etmek isterseniz ayarlayın */
+}
+
+/* Küçük ekranlarda stacked davranışa geri dön ve görsel maksimum yüksekliği azalt */
+@media (max-width: 768px) {
+    .vizyon-section .row { align-items: stretch; }
+    .vizyon-section .vizyon-foto img { max-height: 320px; border-radius: 8px; }
+    .vizyon-section .vizyon-bilgi { padding-left: 0; }
+    .vizyon-section .vizyon-bilgi .btn { margin-top: 1rem; align-self: stretch; }
+}
+</style>
+</head>
+<body>
+ <header class="main-header">
+        <div class="container">
+            <nav class="main-nav">
+                <a href="index.html" class="logo"> 
+                    <img src="images/logo.png" alt="Esenkıyı Şirket Logosu">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li class="dropdown">
+                        <a href="#">Hakkımızda</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="sirket-profili.html">Şirket Profili</a></li>
+                            <li><a href="kurucumuz.html">Kurucumuz</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Hizmetlerimiz</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="romorkorculuk.html">Römorkörcülük</a></li>
+                            <li><a href="gemi-kurtarma.html">Gemi Kurtarma</a></li>
+                            <li><a href="gemi-acenteligi.html">Gemi Acenteliği</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+                <div class="lang-switch-wrapper">
+                    <a href="kurucumuz.html" class="lang-btn active">TR</a>
+    
+                    <a href="en/founder.html" class="lang-btn">EN</a>
+                </div>
+                <button class="menu-toggle" aria-label="Menü Aç/Kapat">
+                    <span class="hamburger"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <main><div id="top"></div>
+        <section class="hero-section about-hero bg-primary-dark bg-section">
+          <div class="image-background-container hero-image-bg-layer" style="background-image: url('images/kaptan.jpg');">
+            <!-- alternatif: <img> istemiyorsanız bu yapıyı kullanın; şu an background-image inline olarak ayarlandı -->
+          </div>
+
+          <div class="hero-overlay-dark image-overlay"></div>
+
+          <div class="container hero-content-wrapper text-left">
+            <div class="hero-text-block">
+              <h1 class="hero-overline-title">KURUCUMUZ</h1>
+
+              <P class="hero-main-heading">Kaptan Ahmet Yılmaz: Denizcilikte Bir Ömür</P>
+
+              <p class="lead-text-light">Denizcilik tutkusuyla çıktığı yolda, engin tecrübesi ve liderlik vasfıyla Esenkıyı Denizcilik'i kurarak sektörde güven ve inovasyonun simgesi haline geldi.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="gallery-section">
+    <div class="gallery-container">
+        
+        <div class="gallery-item">
+            <img src="images/kurucu1.jpg" alt="Açıklayıcı Resim 1">
+            <div class="overlay">
+                <h3 class="overlay-title">VİZYONER LİDERLİK</h3>
+                <p class="overlay-text">Şirketimizin kuruluşundan bugüne uzanan ilham verici yolculuğunun mimarı. Sektöre yön veren kararlarıyla geleceği şekillendiriyor.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/kurucu2.jpg" alt="Açıklayıcı Resim 2">
+            <div class="overlay">
+                <h3 class="overlay-title">OPERASYONEL MÜKEMMELLİK</h3>
+                <p class="overlay-text">Proje yönetimi ve operasyonel süreçlerin kusursuz işlemesini sağlayan kilit isim. Verimlilik ve kalite onun temel prensibidir.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/kurucu3.jpg" alt="Açıklayıcı Resim 3">
+            <div class="overlay">
+                <h3 class="overlay-title">FİNANSAL STRATEJİST</h3>
+                <p class="overlay-text">Güçlü finansal yapımızın ve sürdürülebilir büyümemizin arkasındaki deneyimli isim. Risk yönetimi ve yatırım stratejilerinde uzmandır.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/kurucu4.jpg" alt="Açıklayıcı Resim 4">
+            <div class="overlay">
+                <h3 class="overlay-title">TEKNOLOJİ VE İNOVASYON</h3>
+                <p class="overlay-text">Şirketimizin dijital dönüşümünü yöneten, teknolojik yeniliklere öncülük eden kurucu. Çözümlerimize modern bakış açısı katıyor.</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/kurucu5.jpg" alt="Açıklayıcı Resim 5">
+            <div class="overlay">
+                <h3 class="overlay-title">KURUMSAL İLİŞKİLER UZMANI</h3>
+                <p class="overlay-text">Global ortaklıklarımızı ve güçlü müşteri ilişkilerimizi yöneten isim. Şirketimizin dış yüzü ve güvenilirliğinin teminatıdır.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+        
+
+        <section class="vizyon-section bg-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-2 vizyon-foto">
+                        <img src="images/kurucumuzliderlik.jpg" alt="Esenkıyı Denizcilik Gelecek Vizyonu">
+                    </div>
+                    <div class="col-2 vizyon-bilgi">
+                        <h2>Liderlik Felsefesi ve Gelecek Vizyonu</h2>
+                        <p>Kaptan Ahmet Yılmaz'ın liderlik anlayışı, **dürüstlük, şeffaflık** ve güçlü ekip ruhu üzerine kurulmuştur. Çalışanların sürekli gelişimini teşvik eder ve her bir bireyin şirkete değer kattığına inanır.</p>
+                        <p>Şirketin temelini oluşturan inovasyon ve sürdürülebilirlik prensipleriyle sektöre yön vermeyi hedeflemektedir. Esenkıyı Denizcilik olarak, dijitalleşen denizcilik dünyasında çevreye duyarlı ve teknolojik çözümlerle öncü olmayı vizyon edinmiştir.</p>
+                        <a href="#" class="btn btn-secondary">Vizyonumuzu Keşfedin »</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section>
+    <footer>
+        <div class="container">
+            <div>
+                <div class="footer-brand">ESENKIYI</div> 
+                <div class="footer-slogan">Denizcilikte güven, kalite ve tecrübe ile yanınızdayız.</div>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        <div class="container copyright">
+            © 2024 ESENKIYI. Tüm hakları saklıdır.
+        </div>
+    </footer>
+</section>
+   
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="js/global.js"></script>
+    <script src="js/kurucumuz-animasyon.js"></script>
+     <script src="js/ok.js"></script>
+     <script src="js/kaydirma.js"></script>
+     <script src="js/main.js"></script>
+    <a href="#top" id="scroll-to-top" class="scroll-to-top-btn" title="Başa Dön">
+    <i class="fas fa-arrow-up"></i> 
+</a>
+</body>
+</html>

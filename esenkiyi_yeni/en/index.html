@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESENKIYI - Reliable Towage Services of the Seas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;0&family=Literata:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../css/abstracts/variables.css"> 
+    <link rel="stylesheet" href="../css/base/reset.css">
+    <link rel="stylesheet" href="../css/base/base.css"> <link rel="stylesheet" href="../css/vendors/normalize.css">
+
+    <link rel="stylesheet" href="../css/layout/grid.css">
+    <link rel="stylesheet" href="../css/layout/header.css">
+    <link rel="stylesheet" href="../css/layout/footer.css">
+    <link rel="stylesheet" href="../css/layout/navigation.css">
+    
+    <link rel="stylesheet" href="../css/components/buttons.css">
+    <link rel="stylesheet" href="../css/components/cards.css">
+    <link rel="stylesheet" href="../css/components/forms.css">
+
+    <link rel="stylesheet" href="../css/pages/home.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* Menü yüksekliği 70px olarak ayarlandığı için bu padding eklendi. */
+        body {
+            padding-top: 70px;
+        }
+
+        /* Üstteki 70px boşluğu çıkardıktan sonra
+           ana içerik (main) kalan yükseklikte dikey ve yatay ortalanır.
+           Eğer sadece dikey ortalamak isterseniz justify-content:center; kullanın.
+           Eğer içeriği hem yatay hem dikey ortalamak isterseniz aşağıdaki kuralları genişletebilirsiniz. */
+        main {
+            min-height: calc(100vh - 70px); /* header yüksekliğini çıkar */
+            display: flex;
+            flex-direction: column; /* içerik bloklarının dikey dizilimi korunur */
+            justify-content: center; /* dikey ortala */
+            align-items: center;     /* isteğe göre yatay ortalamayı etkinleştirir */
+            box-sizing: border-box;
+            padding: 1rem 0; /* küçük iç boşluk bırak (isteğe bağlı) */
+        }
+
+        /* Eğer belirli section'ların normal akışta kalmasını isterseniz
+           onlara özel bir sınıf verip (ör. .no-center) aşağıdaki kuralı kullanabilirsiniz:
+        main > .no-center { align-self: stretch; justify-self: start; } */
+    </style>
+    <link rel="icon" type="image/png" href="../images/favicon-32x32.png">
+</head>
+<body>
+
+   <header class="main-header">
+        <div class="container">
+            <nav class="main-nav">
+                <a href="index.html" class="logo"> 
+                    <img src="../images/logo.png" alt="Esenkıyı Company Logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="company-profile.html">Company Profile</a></li>
+                            <li><a href="founder.html">Founder</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Our Services</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="towage-services.html">Towage</a></li>
+                            <li><a href="ship-salvage.html">Ship Salvage</a></li>
+                            <li><a href="ship-agency.html">Ship Agency</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="lang-switch-wrapper">
+                    <a href="../index.html" class="lang-btn ">TR</a>
+    
+                    <a href="en/index.html" class="lang-btn active">EN</a>
+                </div>
+                <button class="menu-toggle" aria-label="Open/Close Menu">
+                    <span class="hamburger"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <div id="top"></div>
+<section class="hero-section about-hero bg-primary-dark bg-section">
+  <div class="image-background-container hero-image-bg-layer" style="background-image: url('../images/yeni.jpg');">
+    <!-- alternatif: <img> istemiyorsanız bu yapıyı kullanın; şu an background-image inline olarak ayarlandı -->
+  </div>
+
+  <div class="hero-overlay-dark image-overlay"></div>
+
+  <div class="container hero-content-wrapper text-left">
+    <div class="hero-text-block">
+      <h1 class="hero-overline-title">ESENKIYI</h1>
+
+      <P class="hero-main-heading">The Architecture of Trust and Experience in Maritime</P>
+
+      <p class="lead-text-light">Founded in 2015 under the leadership of <strong>Captain Ahmet Yılmaz</strong>, Esenkıyı has become the address of trust and excellence in maritime operations by combining over 30 years of experience in the sector with a modern management approach.</p>
+    </div>
+  </div>
+</section>
+
+
+
+    <main>
+<section class="about-section bg-section">
+    <div class="container">
+        
+        <div class="container text-center hero-content-wrapper"> 
+            <div>
+                <!-- Buton görünümü için .btn-title eklendi; metni manuel değiştirmek isterseniz burayı güncelleyin -->
+                <h1 class="main-title btn-title" role="heading" aria-level="1">Reliable Towage Services of the Seas</h1>
+            </div>
+        </div>
+        <br><br>
+        <div class="row align-items-center about-content-row"> 
+            
+            <div class="col-md-6 image-col"> 
+                <img src="../images/hakkımızda.jpg" alt="Company Operations" class="image-col.image-pos-left  about-image-item">
+            </div>
+
+            <div class="col-md-6 text-col"> 
+                <div class="about-text-wrapper">
+                    <h2 class="section-heading">About Us</h2>
+                    <p>
+                        Our company has been providing reliable and professional solutions in the maritime sector for years.
+                        With our towage, ship salvage, and agency services, we ensure that your operations are safe and efficient. Our company has been providing reliable and professional solutions in the maritime sector for years.
+                        With our towage, ship salvage, and agency services, we ensure that your operations are safe and efficient. Our company has been providing reliable and professional solutions in the maritime sector for years.
+                        With our towage, ship salvage, and agency services, we ensure that your operations are safe and efficient.
+                    </p><br>
+
+                    <a href="towage-services.html" class="btn btn-primary cta-button mt-4">Discover Our Services</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section class="bg-light bg-section">
+            <div class="container text-center">
+               <h2 class="btn-title">3 Key Reliable Solutions from ESENKIYI</h2>
+                <div class="row">
+                    <div class="col-3">
+                        <div class="card">
+                            <i class="card-icon fas fa-anchor" aria-hidden="true"></i>
+                            <h3>Towage</h3>
+                            <p>Safe and powerful service in port berthing, unberthing, and offshore support operations.</p>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card">
+                            <i class="card-icon fas fa-life-ring" aria-hidden="true"></i>
+                            <h3>Ship Salvage</h3>
+                            <p>24/7 emergency response team for maritime accidents, grounding, and towing operations.</p>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card">
+                            <i class="card-icon fas fa-ship" aria-hidden="true"></i>
+                            <h3>Ship Agency</h3>
+                            <p>Fully authorized port representation for port formalities, customs clearance, and supply processes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+       
+        
+       
+
+        <div class="bg-secondary bg-section">
+            <div class="container text-center">
+              <h2 class="btn-title">Why ESENKIYI? Differentiating Advantages</h2>
+                <div class="row">
+                    <div class="col-4">
+                        <div class="card">
+                            <i class="card-icon fas fa-clock" aria-hidden="true"></i>
+                            <h3>24/7 Emergency Response</h3>
+                            <p>Instant and uninterrupted support with our sea and land teams in case of operational risk.</p>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="card">
+                            <i class="card-icon fas fa-tachometer-alt" aria-hidden="true"></i>
+                            <h3>High Bollard Pull</h3>
+                            <p>We guarantee the safe maneuvering of the largest ships with our powerful engine and towing capacity.</p>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="card">
+                            <i class="card-icon fas fa-shield-alt" aria-hidden="true"></i>
+                            <h3>Zero Accident Principle</h3>
+                            <p>Personnel trained to international standards and strict safety protocols.</p>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="card">
+                            <i class="card-icon fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <h3>Local Port Expertise</h3>
+                            <p>Deep local knowledge and mastery of bureaucratic processes in Turkey's main ports.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+       <section class="stats-section bg-primary-light bg-section"> 
+    <div class="container">
+        
+       
+
+        <div class="stats-master-card"> 
+            <div class="row about-main-header mb-5">
+                <div class="col-12 text-center">
+                    <!-- Buton görünümü için .btn-title eklendi; hover efekti yok -->
+                    <h2 class="section-heading btn-title">ESENKIYI in Numbers</h2>
+                </div>
+            </div>
+            
+            <div class="row align-items-center"> 
+                
+                <div class="col-md-5 stats-visual-col">
+                    <img src="../images/kaptan.jpg" alt="ESENKIYI Fleet Image" class="stats-master-image">
+                </div>
+
+                <div class="col-md-7 stats-grid-wrapper">
+                    <div class="row stats-grid">
+                        
+                        <div class="col-6 stats-item-col"> 
+                            <div class="stat-inner-item"> 
+                                <div class="stat-icon-wrapper">
+                                   
+                                    <span class="stat-number"><span class="counter" data-count="25">0</span><span class="stat-suffix">+</span></span>
+                                </div>
+
+                                <div class="stat-text">
+                                    <!-- İkona görsel olarak ekleyin: images/icons/tecrube.svg (kendi dosyanızı koyun) -->
+                                    <img class="stat-icon-img" src="../images/arrow.png" alt="Arrow ikonu">
+                                    <p>Years of<br>Experience</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-6 stats-item-col">
+                            <div class="stat-inner-item">
+                                <div class="stat-icon-wrapper">
+                    
+                                    <span class="stat-number"><span class="counter" data-count="450">0</span><span class="stat-suffix">+</span></span>
+                                </div>
+
+                                <div class="stat-text">
+                                    <!-- images/icons/operasyon.svg kullanabilirsiniz -->
+                                    <img class="stat-icon-img" src="../images/arrow.png" alt="Arrow ikonu">
+                                    <p>Successful<br>Operations</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-6 stats-item-col">
+                            <div class="stat-inner-item">
+                                <div class="stat-icon-wrapper">
+                                    
+                                    <span class="stat-number"><span class="counter" data-count="10">0</span><span class="stat-suffix">+</span></span>
+                                </div>
+
+                                <div class="stat-text">
+                                    <!-- images/icons/filo.svg kullanabilirsiniz -->
+                                    <img class="stat-icon-img" src="../images/arrow.png" alt="Arrow ikonu">
+                                    <p>Modern<br>Fleet</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-6 stats-item-col">
+                            <div class="stat-inner-item">
+                                <div class="stat-icon-wrapper">
+                                    
+                                    <span class="stat-number"><span class="counter" data-count="99">0</span><span class="stat-suffix">%</span></span>
+                                </div>
+
+                                <div class="stat-text">
+                                    <!-- images/icons/memnuniyet.svg kullanabilirsiniz -->
+                                    <img class="stat-icon-img" src="../images/arrow.png" alt="Arrow ikonu">
+                                    <p>Customer<br>Satisfaction</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                    <!-- CTA: kart içinde, stats-grid'in alt hizasında ortalanmış -->
+                    <div class="cta-row">
+                        <a href="contact.html" class="btn btn-primary cta-button">Plan Your Port Operation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+    </div>
+</section>
+        
+       
+
+    </main>
+    <section>
+    <footer>
+    <div class="container">
+        <div>
+            <div class="footer-brand">ESENKIYI</div> 
+            <div class="footer-slogan">We stand by you with trust, quality, and experience in maritime services.</div>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </div>
+    <div class="container copyright">
+        © 2024 ESENKIYI. All rights reserved.
+    </div>
+</footer>
+</section>
+   <script src="https://unpkg.com/scrollreveal"></script>
+
+    <script src="../js/global.js"></script>
+    <script src="../js/index.js"></script>
+     <script src="../js/ok.js"></script>
+     <script src="../js/kaydirma.js"></script>
+     <script src="../js/main.js"></script>
+    <a href="#top" id="scroll-to-top" class="scroll-to-top-btn" title="Back to Top">
+    <i class="fas fa-arrow-up"></i> 
+</a>
+</body>
+</html>
+

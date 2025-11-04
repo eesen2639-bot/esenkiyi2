@@ -1,0 +1,108 @@
+
+body {
+    font-family: var(--font-body);
+    color: var(--dark-color); /* Varsayılan metin rengi */
+    background-color: var(--white-color); /* Varsayılan arka plan rengi */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--primary-color); /* Başlıklar için varsayılan renk */
+}
+
+
+
+
+
+body {
+    font-family: var(--font-body); /* Literata */
+    color: var(--dark-color);
+    line-height: 1.6;
+    background-color: var(--white-color);
+      padding-top: 70px !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading); /* DM Serif Text */
+    color: var(--primary-color);
+    margin-bottom: 0.5em; /* Başlık altı boşluğu */
+    line-height: 1.2;
+}
+
+h1 { font-size: 2.8rem; }
+h2 { font-size: 2.2rem; }
+h3 { font-size: 1.6rem; }
+
+/* Global Kapsayıcı (Container) Tanımlaması */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem; /* Yan boşluklar (responsive) */
+}
+/* css/base/_base.css (Eklenen Yardımcı Renk Sınıfları) */
+
+/* ------------------------------------------- */
+/* YARDIMCI RENK VE HİZALAMA SINIFLARI */
+/* ------------------------------------------- */
+
+/* css/base/_base.css (GÜNCELLENMİŞ YARDIMCI RENK SINIFLARI) */
+
+/* ------------------------------------------- */
+/* YARDIMCI ARKA PLAN TASARIM SINIFLARI */
+/* ------------------------------------------- */
+
+/* Temel Stil: Tüm renkli alanlara hafif dikey dolgu ekler */
+.bg-section {
+    padding: 2rem 1rem; /* Dikey boşluğu artır */
+}
+
+/* 1. BİRİNCİL RENK (Koyu Mavi - En Güçlü Vurgu) */
+.bg-primary {
+    background-color: var(--white-color);
+    color: var(--white-color); /* Metin rengi beyaz */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* Bölüme derinlik katar */
+}
+
+/* 2. İKİNCİL RENK (Açık Mavi - Hafif Vurgu) */
+.bg-secondary {
+    background-color: var(--white-color);
+    color: var(--dark-color);
+     /* Üstte kurumsal çizgi */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* 3. VURGU RENGİ (Kırmızı/Turuncu - Acil Durum/Dikkat Çekme) */
+.bg-accent {
+    background-color: var(--white-color);
+    color: var(--dark-color); /* Metin rengi koyu daha okunaklı olur */
+    font-weight: 700;
+}
+
+/* 4. AÇIK BİRİNCİL RENK (Hafif Vurgu) */
+/* Mevcut secondary-color'ı kullanarak daha sade bir görünüm elde ediyoruz. */
+.bg-primary-light {
+    background-color: var(--white-color);
+    color: var(--dark-color);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05); /* Çok hafif bir ayrım çizgisi */
+}
+
+/* 5. NÖTR AÇIK RENK (Standart Beyaz/Açık Gri) */
+.bg-light {
+    background-color: var(--white-color); /* Varsayılan Açık Gri tonunuz */
+    color: var(--dark-color);
+}
+
+/* --- Metin Hizalama Sınıfları --- */
+.text-center {
+    text-align: center;
+}
+.text-left {
+    text-align: left;
+}
+/* ... diğer hizalama sınıfları ... */
+/* css/base/_base.css */
+
+body {
+    /* Sabit menünün (70px) arkasına içeriğin kaymasını engeller. */
+    padding-top: 70px; 
+}
